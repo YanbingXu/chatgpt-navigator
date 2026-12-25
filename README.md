@@ -31,7 +31,7 @@ Supercharge your ChatGPT experience with timeline navigation and session folder 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yanbing-xu/chatgpt-navigator.git
+   git clone https://github.com/YanbingXu/chatgpt-navigator.git
    cd chatgpt-navigator
    ```
 2. Install dependencies:
